@@ -7,5 +7,5 @@ I will provide links to the resources I used. This wiki is the proper reference 
 
 [Digital Image Processing Using MATLAB](http://www.imageprocessingplace.com/DIPUM-3E/dipum3e_main_page.htm)
 ![](https://github.com/qalmaqihir/BrainMRIProject/blob/main/book2.PNG)
-
+[Image Processing and Acquisition using Python](https://www.amazon.com/dp/1466583754/?tag=thefreestud0a-20&linkCode=ogi&th=1&psc=1)
 ![](https://github.com/qalmaqihir/BrainMRIProject/blob/main/book1.PNG)
