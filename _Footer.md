@@ -1,1 +1,1 @@
-[About](https://github.com/qalmaqihir/BrainMRIProject/wiki/About)
+[Home |](https://github.com/qalmaqihir/BrainMRIProject/wiki)[About |](https://github.com/qalmaqihir/BrainMRIProject/wiki/About)
