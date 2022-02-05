@@ -1,1 +1,1 @@
-[Home |](https://github.com/qalmaqihir/BrainMRIProject/wiki)[About |](https://github.com/qalmaqihir/BrainMRIProject/wiki/About)
+[Home | ](https://github.com/qalmaqihir/BrainMRIProject/wiki)[About | ](https://github.com/qalmaqihir/BrainMRIProject/wiki/About) Copyright © 2021-2022. [Documentation terms of use.](https://github.com/qalmaqihir/BrainMRIProject/blob/main/LICENSE)
